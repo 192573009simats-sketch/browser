@@ -1,0 +1,2 @@
+Set __COMPAT_LAYER=RunAsInvoker
+Start Simats_Secure_Browser
